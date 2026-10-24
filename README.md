@@ -11,7 +11,8 @@ To write a python program to find the inverse of a matrix
 ### Step 4: 
 
 ## Program:
-## Output:
+## Output:![Uploading Screenshot 2026-10-24 090118.png…]()
+
 ## Result:
 Thus the inverse of given matrix is successfully solved using python program
 
