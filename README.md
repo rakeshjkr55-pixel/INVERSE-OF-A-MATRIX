@@ -12,8 +12,11 @@ To write a python program to find the inverse of a matrix
 
 ## Program:
 #Program to find the inverse of a matrix.
+
 #Developed by: Rakesh J
+
 #RegisterNumber: 26011138
+
 A = [[2.0, 1.0, 1.0],
      [1.0, 1.0, 1.0],
      [1.0, -1.0, 2.0]]
